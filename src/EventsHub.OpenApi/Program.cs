@@ -5,6 +5,7 @@ using Newtonsoft.Json.Serialization;
 var builder = WebApplication.CreateBuilder(args);
 var services = builder.Services;
 
+
 services
     .AddOpenApiDocument(document =>
     {
